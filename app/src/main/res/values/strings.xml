@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">DL Ruang Manager</string>
+    <string name="app_tagline">Personal AI Agent Workspace</string>
+    <string name="nav_accounts">Akun AI</string>
+    <string name="nav_groups">Grup AI</string>
+    <string name="nav_network">Proxy &amp; Sync</string>
+    <string name="nav_notebook">Notebook</string>
+    <string name="nav_browser">Browser</string>
+    <string name="quick_switcher_title">Pindah Cepat</string>
+    <string name="action_settings">Pengaturan</string>
+    <string name="action_add_account">Tambah Akun</string>
+    <string name="action_add_group">Buat Grup AI</string>
+    <string name="action_add_proxy">Tambah Proxy</string>
+    <string name="action_add_note">Catatan Baru</string>
+    <string name="notice_firebase_placeholder">Grup Multi-AI real: anggota Muse menjawab lewat jembatan protokol, anggota API lewat endpoint-nya.</string>
+</resources>

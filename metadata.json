@@ -1,0 +1,6 @@
+{
+  "name": "DL Ruang Manager",
+  "description": "Personal AI Agent Workspace & Multi-AI Account Manager dengan manajemen akun, grup Multi-Agent, proxy pool, sinkronisasi terenkripsi, Global Notebook, dan browser internal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
